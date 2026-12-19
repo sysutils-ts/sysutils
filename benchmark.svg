@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='338' viewBox='0 0 800 338'>
+  <rect width='800' height='338' fill='#ffffff' stroke='#e5e7eb' stroke-width='1' rx='8' />
+  <text x='20' y='28' font-size='18' font-weight='700' fill='#111827'>@sysutils/ps benchmark</text>
+  <text x='20' y='50' font-size='12' fill='#6b7280'>linux-x64 — pid,ppid,name — 20 runs</text>
+  <rect x='558' y='40' width='12' height='12' fill='#2563eb' rx='2' />
+  <text x='576' y='50' font-size='12' fill='#4b5563'>Mean</text>
+  <rect x='632' y='40' width='12' height='12' fill='#60a5fa' rx='2' />
+  <text x='650' y='50' font-size='12' fill='#4b5563'>P95</text>
+  <rect x='706' y='40' width='12' height='12' fill='#93c5fd' rx='2' />
+  <text x='724' y='50' font-size='12' fill='#4b5563'>P99</text>
+  <line x1='230' y1='80' x2='230' y2='290' stroke='#f3f4f6' stroke-width='1' />
+  <line x1='342.5' y1='80' x2='342.5' y2='290' stroke='#f3f4f6' stroke-width='1' />
+  <line x1='455' y1='80' x2='455' y2='290' stroke='#f3f4f6' stroke-width='1' />
+  <line x1='567.5' y1='80' x2='567.5' y2='290' stroke='#f3f4f6' stroke-width='1' />
+  <line x1='680' y1='80' x2='680' y2='290' stroke='#f3f4f6' stroke-width='1' />
+  <line x1='230' y1='80' x2='230' y2='290' stroke='#d1d5db' stroke-width='1' />
+  <line x1='230' y1='290' x2='680' y2='290' stroke='#d1d5db' stroke-width='1' />
+  <text x='230' y='308' text-anchor='middle' font-size='11' fill='#9ca3af'>0 ms</text>
+  <text x='342.5' y='308' text-anchor='middle' font-size='11' fill='#9ca3af'>7.5 ms</text>
+  <text x='455' y='308' text-anchor='middle' font-size='11' fill='#9ca3af'>15 ms</text>
+  <text x='567.5' y='308' text-anchor='middle' font-size='11' fill='#9ca3af'>22.5 ms</text>
+  <text x='680' y='308' text-anchor='middle' font-size='11' fill='#9ca3af'>30 ms</text>
+  <text x='218' y='119' text-anchor='end' font-size='12' fill='#111827'>@sysutils/ps CLI</text>
+  <text x='218' y='133' text-anchor='end' font-size='10' fill='#9ca3af'>Processes: 168</text>
+  <rect x='230' y='90.5' width='177.81628125' height='13' fill='#2563eb' rx='3' />
+  <text x='413.81628125' y='101.5' font-size='11' fill='#374151'>11.854</text>
+  <rect x='230' y='108.5' width='203.61415499999973' height='13' fill='#60a5fa' rx='3' />
+  <text x='439.61415499999976' y='119.5' font-size='11' fill='#374151'>13.574</text>
+  <rect x='230' y='126.5' width='205.26829500000022' height='13' fill='#93c5fd' rx='3' />
+  <text x='441.2682950000002' y='137.5' font-size='11' fill='#374151'>13.685</text>
+  <text x='218' y='189' text-anchor='end' font-size='12' fill='#111827'>@sysutils/ps in-process</text>
+  <text x='218' y='203' text-anchor='end' font-size='10' fill='#9ca3af'>Processes: 167</text>
+  <rect x='230' y='160.5' width='101.30817000000114' height='13' fill='#2563eb' rx='3' />
+  <text x='337.30817000000116' y='171.5' font-size='11' fill='#374151'>6.754</text>
+  <rect x='230' y='178.5' width='116.08863150000354' height='13' fill='#60a5fa' rx='3' />
+  <text x='352.08863150000354' y='189.5' font-size='11' fill='#374151'>7.739</text>
+  <rect x='230' y='196.5' width='247.103838299997' height='13' fill='#93c5fd' rx='3' />
+  <text x='483.103838299997' y='207.5' font-size='11' fill='#374151'>16.474</text>
+  <text x='218' y='259' text-anchor='end' font-size='12' fill='#111827'>ps-list (full list, all fields)</text>
+  <text x='218' y='273' text-anchor='end' font-size='10' fill='#9ca3af'>Processes: 168</text>
+  <rect x='230' y='230.5' width='270.94320224999865' height='13' fill='#2563eb' rx='3' />
+  <text x='506.94320224999865' y='241.5' font-size='11' fill='#374151'>18.063</text>
+  <rect x='230' y='248.5' width='348.89249624999644' height='13' fill='#60a5fa' rx='3' />
+  <text x='584.8924962499964' y='259.5' font-size='11' fill='#374151'>23.259</text>
+  <rect x='230' y='266.5' width='363.1310392499955' height='13' fill='#93c5fd' rx='3' />
+  <text x='599.1310392499955' y='277.5' font-size='11' fill='#374151'>24.209</text>
+  <text x='780' y='322' text-anchor='end' font-size='11' fill='#9ca3af'>v26.15.0 / 2026-12-19 04:46:07</text>
+</svg>
